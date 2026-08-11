@@ -1,0 +1,57 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  height: 36px;
+  padding: 8px 20px;
+  border-radius: var(--radius-full);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.12s ease, border-color 0.12s ease, transform 0.06s ease;
+  white-space: nowrap;
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+}
+
+.btn--primary {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.btn--primary:active {
+  background: var(--color-ink-deep);
+}
+
+.btn--primary:disabled {
+  background: var(--color-surface-soft);
+  color: var(--color-mute);
+}
+
+.btn--secondary {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  border: 1px solid var(--color-hairline-strong);
+}
+
+.btn--secondary:active {
+  background: var(--color-surface-soft);
+}
+
+.btn--on-dark {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+}
+
+.btn--on-dark:active {
+  background: var(--color-surface-soft);
+}
+
+.btn--block {
+  width: 100%;
+}
